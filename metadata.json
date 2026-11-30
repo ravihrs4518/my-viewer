@@ -1,0 +1,6 @@
+{
+  "name": "My Viewer",
+  "description": "Lightweight native Android universal document viewer, editor, converter, and AES-256 encrypted file vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

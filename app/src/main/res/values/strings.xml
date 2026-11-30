@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">My Viewer</string>
+    <string name="subtitle_vault_ready">Local Vault Ready</string>
+
+    <string name="action_open">Open</string>
+    <string name="action_vault">Vault</string>
+    <string name="action_new_doc">New Doc</string>
+    <string name="action_save">Save</string>
+    <string name="action_convert">Convert As…</string>
+    <string name="action_encrypt">Encrypt</string>
+    <string name="action_decrypt">Decrypt</string>
+    <string name="action_share">Share</string>
+    <string name="action_print">Print</string>
+
+    <string name="tool_rotate">Rotate 90°</string>
+    <string name="tool_crop">Crop</string>
+    <string name="tool_bw">B&amp;W</string>
+    <string name="tool_pen">Red Pen</string>
+    <string name="tool_highlight">Highlight</string>
+    <string name="tool_stamp">Stamp</string>
+    <string name="tool_undo">Undo</string>
+    <string name="tool_view">Pan / View</string>
+
+    <string name="pdf_prev">Prev</string>
+    <string name="pdf_next">Next</string>
+    <string name="pdf_page_format">Page %1$d / %2$d</string>
+
+    <string name="empty_title">My Viewer Vault</string>
+    <string name="empty_subtitle">Open images, PDFs, Word (.docx), PowerPoint (.pptx), text notes, or AES-256 encrypted (.myv) files. Every file you open is safely imported into your private vault.</string>
+    <string name="empty_btn_open">Open Document</string>
+    <string name="empty_btn_new">Create New Doc</string>
+    <string name="empty_btn_vault">Browse Vault</string>
+
+    <string name="locked_badge">AES-256-GCM ENCRYPTED</string>
+    <string name="locked_title">Protected Vault File</string>
+    <string name="locked_subtitle">Enter the password used to encrypt this file to unlock and view its contents.</string>
+    <string name="locked_btn_decrypt">Decrypt &amp; Open</string>
+
+    <string name="editor_hint">Start typing your document here…</string>
+    <string name="working_default">Processing…</string>
+
+    <string name="cd_vault_emblem">My Viewer vault emblem</string>
+    <string name="cd_locked_emblem">Encrypted file lock emblem</string>
+    <string name="cd_canvas_viewer">Document and image annotation canvas</string>
+    <string name="cd_prev_page">Previous PDF page</string>
+    <string name="cd_next_page">Next PDF page</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mv_primary">#1B3A5C</color>
+    <color name="mv_on_primary">#FFFFFF</color>
+    <color name="mv_primary_container">#D8E6F8</color>
+    <color name="mv_on_primary_container">#0B2038</color>
+
+    <color name="mv_secondary">#B45309</color>
+    <color name="mv_on_secondary">#FFFFFF</color>
+    <color name="mv_secondary_container">#FEF3C7</color>
+    <color name="mv_on_secondary_container">#451A03</color>
+
+    <color name="mv_tertiary">#0F766E</color>
+    <color name="mv_on_tertiary">#FFFFFF</color>
+    <color name="mv_tertiary_container">#CCFBF1</color>
+    <color name="mv_on_tertiary_container">#115E59</color>
+
+    <color name="mv_background">#F6F8FB</color>
+    <color name="mv_surface">#FFFFFF</color>
+    <color name="mv_surface_variant">#E9EFF7</color>
+    <color name="mv_on_surface">#0F172A</color>
+    <color name="mv_on_surface_variant">#475569</color>
+    <color name="mv_outline">#CBD5E1</color>
+    <color name="mv_canvas_stage">#1E293B</color>
+    <color name="mv_error">#DC2626</color>
+    <color name="mv_on_error">#FFFFFF</color>
+</resources>

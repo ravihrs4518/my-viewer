@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MyViewer" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/mv_primary</item>
+        <item name="colorOnPrimary">@color/mv_on_primary</item>
+        <item name="colorPrimaryContainer">@color/mv_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/mv_on_primary_container</item>
+
+        <item name="colorSecondary">@color/mv_secondary</item>
+        <item name="colorOnSecondary">@color/mv_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/mv_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/mv_on_secondary_container</item>
+
+        <item name="colorTertiary">@color/mv_tertiary</item>
+        <item name="colorOnTertiary">@color/mv_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/mv_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/mv_on_tertiary_container</item>
+
+        <item name="android:colorBackground">@color/mv_background</item>
+        <item name="colorSurface">@color/mv_surface</item>
+        <item name="colorSurfaceVariant">@color/mv_surface_variant</item>
+        <item name="colorOnSurface">@color/mv_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/mv_on_surface_variant</item>
+        <item name="colorOutline">@color/mv_outline</item>
+        <item name="colorError">@color/mv_error</item>
+        <item name="colorOnError">@color/mv_on_error</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
